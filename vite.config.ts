@@ -7,6 +7,7 @@ import {viteSingleFile} from 'vite-plugin-singlefile';
 
 export default defineConfig(() => {
   return {
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
@@ -26,6 +27,14 @@ export default defineConfig(() => {
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          }
+
+          const distIndex = path.resolve(distDir, 'index.html');
+          const docsDir = path.resolve(__dirname, 'docs');
+          const docsIndex = path.resolve(docsDir, 'index.html');
+          if (fs.existsSync(distIndex)) {
+            fs.mkdirSync(docsDir, {recursive: true});
+            fs.copyFileSync(distIndex, docsIndex);
           }
         },
       },
