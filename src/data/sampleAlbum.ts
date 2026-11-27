@@ -1,3 +1,7 @@
+import sampleAutumnMountain from '../assets/images/sample_autumn_mountain_1795738787777.jpg';
+import sampleCeramicStudio from '../assets/images/sample_ceramic_studio_1795738789266.jpg';
+import sampleHanokCourtyard from '../assets/images/sample_hanok_courtyard_1795738787938.jpg';
+import sampleJejuCoast from '../assets/images/sample_jeju_coast_1795738788116.jpg';
 import type { ClosingPageData, CoverPageData, PhotoPage } from '../types/album';
 
 export const SAMPLE_ALBUM_TITLE = '빛과 결의 기록';
@@ -18,7 +22,7 @@ export const SAMPLE_CLOSING_PAGE: ClosingPageData = {
 export const SAMPLE_PHOTOS: PhotoPage[] = [
   {
     id: 'sample-1',
-    src: '/src/assets/images/sample_jeju_coast_1795738788116.jpg',
+    src: sampleJejuCoast,
     fileName: 'jeju_coast.jpg',
     title: '성산의 해무',
     description:
@@ -29,7 +33,7 @@ export const SAMPLE_PHOTOS: PhotoPage[] = [
   },
   {
     id: 'sample-2',
-    src: '/src/assets/images/sample_hanok_courtyard_1795738787938.jpg',
+    src: sampleHanokCourtyard,
     fileName: 'hanok_courtyard.jpg',
     title: '비 갠 뒤 한옥 마당',
     description:
@@ -40,7 +44,7 @@ export const SAMPLE_PHOTOS: PhotoPage[] = [
   },
   {
     id: 'sample-3',
-    src: '/src/assets/images/sample_autumn_mountain_1795738787777.jpg',
+    src: sampleAutumnMountain,
     fileName: 'autumn_mountain.jpg',
     title: '새벽 능선의 운해',
     description:
@@ -51,7 +55,7 @@ export const SAMPLE_PHOTOS: PhotoPage[] = [
   },
   {
     id: 'sample-4',
-    src: '/src/assets/images/sample_ceramic_studio_1795738789266.jpg',
+    src: sampleCeramicStudio,
     fileName: 'ceramic_studio.jpg',
     title: '햇살 머금은 흙그릇',
     description:
