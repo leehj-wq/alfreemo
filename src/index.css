@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif-editorial: "Noto Serif KR", Georgia, serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F4F4F5;
+    color: #18181B;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif-editorial);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.album-themed-input::placeholder {
+  color: var(--album-placeholder, #d4d4d8);
+}
+
+.album-themed-input:hover {
+  border-color: var(--album-hover-border, #e4e4e7);
+}
+
+.album-themed-input:focus {
+  border-color: var(--album-focus-border, #18181b);
+}
+
+/* Subtle custom scrollbar for thumbnail strip */
+.album-strip-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.album-strip-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.album-strip-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(24, 24, 27, 0.16);
+  border-radius: 9999px;
+}
+
+.album-strip-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(24, 24, 27, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
